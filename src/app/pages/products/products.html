@@ -1,0 +1,19 @@
+<div class="container">
+
+  <div class="card" *ngFor="let item of products">
+
+    <img [src]="item.thumbnail">
+
+    <h3>{{ item.title }}</h3>
+
+    <p>{{ item.description }}</p>
+
+    <h4>₹ {{ item.price }}</h4>
+
+    <button [routerLink]="['/product-details', item.id]">
+      View Details
+    </button>
+
+  </div>
+
+</div>

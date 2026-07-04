@@ -1,0 +1,21 @@
+<div *ngIf="product">
+
+  <img [src]="product.thumbnail">
+
+  <h2>{{ product.title }}</h2>
+
+  <p>{{ product.description }}</p>
+
+  <h3>₹ {{ product.price }}</h3>
+
+  <p><b>Category:</b> {{ product.category }}</p>
+
+  <p><b>Brand:</b> {{ product.brand || 'N/A' }}</p>
+
+  <button>Buy Now</button>
+
+</div>
+
+<div *ngIf="!product">
+  
+</div>
